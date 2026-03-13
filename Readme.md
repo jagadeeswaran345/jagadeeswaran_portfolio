@@ -54,7 +54,7 @@ I am interested in IoT, embedded systems, web development and technical project 
 - PSG College
 
 ## Contact
-- Email: jagadeeswaran03042005@gmail.com
+- Email: jagadeeswaran345@gmail.com
 - Phone: 9344133779
 - Location: Erode, Tamil Nadu, India
 
